@@ -1,0 +1,624 @@
+1
+00:00:06,667 --> 00:00:09,958
+Suhu di salah satu gudang naik menjadi 42 derajat.
+
+2
+00:00:10,042 --> 00:00:13,500
+Gudang mana yang perlu diperiksa, dan apa yang terjadi di sana?
+
+3
+00:00:13,792 --> 00:00:18,917
+Dengan AURELIA 2.0, tim pusat dan petugas
+gudang bisa melihat kejadian yang sama.
+
+4
+00:00:19,000 --> 00:00:20,458
+Kita mulai dari ruang kendali.
+
+5
+00:00:20,792 --> 00:00:24,958
+Dalam contoh ini, sepuluh satuan mengelola 335 gudang.
+
+6
+00:00:25,000 --> 00:00:28,500
+Ada 670 sensor dan jumlah kamera yang sama.
+
+7
+00:00:28,792 --> 00:00:33,250
+Di sebelah kanan, Anda bisa membandingkan
+stok dengan pergerakan barang hari ini.
+
+8
+00:00:33,292 --> 00:00:35,667
+Di sebelahnya, lihat skor sensor tertinggi.
+
+9
+00:00:35,958 --> 00:00:38,833
+Buka peta Indonesia untuk melihat hubungan antarsatuan.
+
+10
+00:00:38,875 --> 00:00:42,708
+Setiap garis menghubungkan lokasi asal dan tujuan sebuah transaksi.
+
+11
+00:00:43,000 --> 00:00:44,917
+Arahkan penunjuk ke salah satu garis.
+
+12
+00:00:44,958 --> 00:00:50,125
+Kartu transfer muncul, lengkap dengan nomor
+transaksi, jenis barang, jumlah, dan statusnya.
+
+13
+00:00:50,458 --> 00:00:54,042
+Di sini, Gupusmu III mengirim enam belas unit ke Gudmurah V.
+
+14
+00:00:54,125 --> 00:00:57,708
+Kita bisa menelusuri riwayat pengiriman ini langsung dari peta.
+
+15
+00:00:58,000 --> 00:01:01,625
+Mulai dari pembuatan draf, pemeriksaan surat, hingga stok tercatat.
+
+16
+00:01:01,708 --> 00:01:03,500
+Setiap tahap punya penanda waktu.
+
+17
+00:01:03,792 --> 00:01:08,083
+Bila nomor surat perlu dicocokkan, buka tab dokumen pada transaksi yang sama.
+
+18
+00:01:08,417 --> 00:01:10,708
+Sekarang kita kembali ke peringatan suhu tadi.
+
+19
+00:01:10,792 --> 00:01:15,125
+Pilih Gudmurah IV. Peta mendekat dan ringkasan satuan muncul di sebelah kanan.
+
+20
+00:01:15,417 --> 00:01:17,708
+Tiga puluh lima gudang tersusun menurut nomor.
+
+21
+00:01:17,792 --> 00:01:22,167
+Warna pada tiap kotak membantu petugas
+memilih gudang yang perlu dilihat lebih dulu.
+
+22
+00:01:22,458 --> 00:01:27,125
+Pilih gudang empat belas. Dua tayangan kamera
+berdampingan dengan pembacaan sensor.
+
+23
+00:01:27,167 --> 00:01:29,875
+Di bawahnya ada jumlah stok dan mutasi terakhir.
+
+24
+00:01:30,208 --> 00:01:32,792
+Pusat notifikasi mengikuti lokasi pilihan Anda.
+
+25
+00:01:32,833 --> 00:01:38,333
+Merah menandai bahaya, kuning untuk peringatan.
+Pilih cakupan nasional untuk melihat semua satuan.
+
+26
+00:01:42,667 --> 00:01:45,167
+Dari kartu satuan, buka denah tiga dimensi.
+
+27
+00:01:45,250 --> 00:01:49,167
+Atap transparan memperlihatkan sebaran suhu di dalam setiap bangunan.
+
+28
+00:01:49,458 --> 00:01:53,708
+Lihat daftar di kanan. Gudang dengan skor sensor tertinggi muncul di atas.
+
+29
+00:01:53,792 --> 00:01:56,042
+Pilih satu baris untuk memusatkan tampilan.
+
+30
+00:01:56,375 --> 00:01:59,542
+Digital Twin memberi gambaran kawasan dari berbagai sudut.
+
+31
+00:01:59,583 --> 00:02:04,167
+Putar tampilan dan ubah pencahayaan untuk
+melihat jalan, gerbang, dan deretan gudang.
+
+32
+00:02:04,458 --> 00:02:06,167
+Kita kembali ke gudang empat belas.
+
+33
+00:02:06,250 --> 00:02:10,542
+Perhatikan dua titik cahaya di lantai. Masing-masing mewakili satu sensor.
+
+34
+00:02:10,833 --> 00:02:13,875
+Saat bangunan diperbesar, kita bisa membuka atapnya.
+
+35
+00:02:13,958 --> 00:02:17,708
+Sekarang posisi rak, pintu, dan sensor terlihat dalam satu ruang.
+
+36
+00:02:18,000 --> 00:02:24,875
+Sambil melihat bagian dalam gudang, petugas bisa membandingkan
+angka dari kedua sensor dan memeriksa tampilan kameranya.
+
+37
+00:02:25,208 --> 00:02:26,792
+Bagaimana dengan akses kendaraan?
+
+38
+00:02:26,875 --> 00:02:31,125
+Pilih gerbang utama untuk melihat palang dan gambar dari kamera di lokasi itu.
+
+39
+00:02:31,458 --> 00:02:33,167
+Amati palang saat gerbang terbuka.
+
+40
+00:02:33,250 --> 00:02:37,250
+Mobil bergerak melewati pos, dan posisi kendaraan berubah pada denah.
+
+41
+00:02:37,542 --> 00:02:42,167
+Saat pencahayaan berganti, kita tetap bisa mengikuti kendaraan di jalur yang sama.
+
+42
+00:02:42,458 --> 00:02:46,208
+Untuk pengecekan cepat, tanyakan langsung, “Apakah gerbang utama terbuka?”
+
+43
+00:02:46,292 --> 00:02:49,292
+Dari jawaban ini, Anda bisa kembali ke tampilan gerbang.
+
+44
+00:02:53,625 --> 00:02:55,667
+Sekarang kita lihat sumber peringatan tadi.
+
+45
+00:02:55,750 --> 00:02:59,542
+Monitor sensor merangkum lima parameter lingkungan di seluruh gudang.
+
+46
+00:02:59,833 --> 00:03:04,792
+Ada oksida nitrogen, karbon monoksida,
+senyawa organik volatil, suhu, dan kelembapan.
+
+47
+00:03:04,875 --> 00:03:07,167
+Pilih parameter untuk melihat perubahannya.
+
+48
+00:03:07,500 --> 00:03:09,375
+Kita persempit ke gudang empat belas.
+
+49
+00:03:09,417 --> 00:03:14,417
+Dua garis ini menunjukkan apakah perubahan
+terjadi bersamaan atau hanya pada satu titik.
+
+50
+00:03:14,708 --> 00:03:19,708
+Di bawah grafik, nilai masing-masing sensor
+disajikan berdampingan untuk setiap parameter.
+
+51
+00:03:19,792 --> 00:03:22,583
+Petugas bisa membandingkan selisihnya secara langsung.
+
+52
+00:03:22,917 --> 00:03:27,375
+Dalam contoh peringatan kita, sensor pertama mencapai 42 derajat.
+
+53
+00:03:27,417 --> 00:03:31,167
+Angka itu melewati ambang contoh yang disetel pada 40 derajat.
+
+54
+00:03:31,458 --> 00:03:33,542
+Ganti lapisan suhu ke pembacaan gas.
+
+55
+00:03:33,625 --> 00:03:38,833
+Sorotan pada model berubah mengikuti parameter
+pilihan, begitu pula angka di panel sensor.
+
+56
+00:03:39,167 --> 00:03:45,375
+Sebelum memulai giliran jaga, operator bisa memeriksa
+pengaturan alarm dan menguji pengeras suara komputer.
+
+57
+00:03:45,667 --> 00:03:49,917
+Saat ambang terlampaui, notifikasi merah muncul bersama bunyi peringatan.
+
+58
+00:03:50,000 --> 00:03:53,542
+Operator bisa langsung membuka percakapan dengan satuan terkait.
+
+59
+00:03:53,875 --> 00:03:57,958
+Lokasi, nomor sensor, suhu, dan waktu kejadian sudah masuk ke draf pesan.
+
+60
+00:03:58,042 --> 00:04:00,000
+Petugas tinggal menambahkan instruksi.
+
+61
+00:04:00,292 --> 00:04:03,542
+Bila diperlukan, sertakan nomor transaksi dan klip kamera.
+
+62
+00:04:03,625 --> 00:04:06,833
+Penerima bisa memeriksa bukti yang dirujuk dalam percakapan.
+
+63
+00:04:07,125 --> 00:04:09,958
+Untuk koordinasi lintas satuan, gunakan pesan siaran.
+
+64
+00:04:10,042 --> 00:04:13,542
+Periksa kembali daftar penerima dan isi pesan sebelum mengirim.
+
+65
+00:04:17,833 --> 00:04:21,292
+Sekarang mari kita lihat bagaimana tim meninjau rekaman kamera.
+
+66
+00:04:21,375 --> 00:04:24,833
+Daftar kejadian di sebelah kanan memberi titik awal pencarian.
+
+67
+00:04:25,125 --> 00:04:30,333
+Sesuaikan jumlah tayangan di layar, dari empat,
+sembilan, hingga enam belas kamera sekaligus.
+
+68
+00:04:30,625 --> 00:04:32,958
+Buka satu kamera untuk memperbesar gambar.
+
+69
+00:04:33,000 --> 00:04:38,458
+Di bawahnya, Anda dapat memeriksa kejadian terkait
+serta kondisi kedua sensor di gudang tersebut.
+
+70
+00:04:38,750 --> 00:04:42,417
+Bagaimana kalau Anda hanya ingat warna mobil dan waktu kemunculannya?
+
+71
+00:04:42,458 --> 00:04:44,375
+Cukup ketik, “mobil biru malam hari”.
+
+72
+00:04:44,708 --> 00:04:48,917
+AURELIA menerjemahkan kalimat tadi menjadi filter objek, warna, dan waktu.
+
+73
+00:04:48,958 --> 00:04:52,708
+Anda masih bisa mempersempit hasil berdasarkan satuan atau gudang.
+
+74
+00:04:53,000 --> 00:04:55,167
+Hasilnya bisa dilihat sebagai daftar klip.
+
+75
+00:04:55,208 --> 00:04:59,458
+Pilih satu rekaman untuk memeriksa waktu
+dan kamera yang menangkap objek tersebut.
+
+76
+00:04:59,750 --> 00:05:02,000
+Mari ikuti perjalanan mobil ini pada denah.
+
+77
+00:05:02,083 --> 00:05:06,792
+Pukul sembilan malam, kamera pertama
+merekam mobil biru memasuki area gudang satu.
+
+78
+00:05:07,125 --> 00:05:10,208
+Tiga menit kemudian, mobil terlihat di gudang empat belas.
+
+79
+00:05:10,292 --> 00:05:13,875
+Garis pada denah menghubungkan titik pengamatan menurut urutan waktu.
+
+80
+00:05:14,167 --> 00:05:18,583
+Pada pukul sembilan lewat tujuh menit,
+kamera di gudang sembilan merekamnya lagi.
+
+81
+00:05:18,625 --> 00:05:21,167
+Pilih titik mana pun untuk memutar ulang klipnya.
+
+82
+00:05:21,500 --> 00:05:24,708
+Buka riwayat kendaraan untuk meninjau rute itu di Digital Twin.
+
+83
+00:05:24,792 --> 00:05:29,750
+Dua mobil berwarna sama memiliki catatan
+terpisah berdasarkan identitas kendaraannya.
+
+84
+00:05:30,042 --> 00:05:33,458
+Jika perlu menyusun laporan, pilih tanggal dan buka log kejadian.
+
+85
+00:05:33,542 --> 00:05:35,833
+Setiap baris mengarah ke rekaman yang sesuai.
+
+86
+00:05:36,125 --> 00:05:43,333
+Untuk peninjauan personel, petugas dapat memberi label pada wajah
+yang terdeteksi atau menghubungkannya dengan data personel gudang.
+
+87
+00:05:43,667 --> 00:05:45,833
+Pilih satu profil dan tanggal pemeriksaan.
+
+88
+00:05:45,917 --> 00:05:51,167
+Perpindahan antarkamera dapat ditinjau bersama
+klip pada setiap titik, tanpa meninggalkan denah.
+
+89
+00:05:51,500 --> 00:05:54,292
+Saat tanggal diganti, daftar kejadian ikut berubah.
+
+90
+00:05:54,333 --> 00:05:58,333
+Dengan cara ini, petugas dapat memisahkan aktivitas pada hari yang berbeda.
+
+91
+00:06:02,625 --> 00:06:05,750
+Setelah memeriksa kondisi gudang, mari kita lihat isinya.
+
+92
+00:06:05,792 --> 00:06:09,458
+Dashboard inventori memisahkan stok tersedia, tertahan, dan rusak.
+
+93
+00:06:09,792 --> 00:06:13,208
+Grafik membantu Anda membaca perubahan stok selama satu bulan.
+
+94
+00:06:13,292 --> 00:06:17,042
+Di bawahnya, katalog visual menampilkan jumlah setiap jenis munisi.
+
+95
+00:06:17,333 --> 00:06:20,417
+Untuk memeriksa persediaan per gudang, beralih ke daftar.
+
+96
+00:06:20,500 --> 00:06:24,958
+Nomor lot, jumlah tersedia, dan tanggal kedaluwarsa berada di baris yang sama.
+
+97
+00:06:25,250 --> 00:06:28,500
+Kita buka kembali gudang empat belas, kali ini dari menu stok.
+
+98
+00:06:28,583 --> 00:06:32,458
+Pilih satu produk untuk melihat model tiga dimensi dan rincian jumlahnya.
+
+99
+00:06:32,750 --> 00:06:37,167
+Perhatikan angka di atas. Saldo awalnya sembilan ratus lima puluh empat unit.
+
+100
+00:06:37,208 --> 00:06:39,833
+Ada sembilan belas unit masuk dan delapan keluar.
+
+101
+00:06:40,125 --> 00:06:42,542
+Hasilnya, sembilan ratus enam puluh lima unit.
+
+102
+00:06:42,583 --> 00:06:46,792
+Buka tab mutasi untuk menemukan dua
+transaksi yang menjelaskan perubahan tadi.
+
+103
+00:06:47,125 --> 00:06:50,542
+Untuk pertanyaan singkat, cukup ketik, “Berapa stok di gudang tiga?”
+
+104
+00:06:50,583 --> 00:06:53,583
+Jawaban menampilkan total dan rincian per jenis barang.
+
+105
+00:06:53,875 --> 00:06:57,125
+Saat stok opname, petugas mencatat jumlah fisik tiap barang.
+
+106
+00:06:57,208 --> 00:07:01,625
+Panel hasil hitung memperlihatkan selisih yang perlu diperiksa sebelum pengajuan.
+
+107
+00:07:05,917 --> 00:07:08,125
+Lalu, bagaimana perubahan stok tadi dicatat?
+
+108
+00:07:08,208 --> 00:07:12,750
+Di menu transaksi, petugas dapat memantau
+penerimaan, pengeluaran, dan transfer.
+
+109
+00:07:13,083 --> 00:07:18,750
+Susun berdasarkan tahap untuk melihat pekerjaan
+yang menunggu pemeriksaan, inspeksi, atau persetujuan.
+
+110
+00:07:18,792 --> 00:07:20,542
+Mari kita buka contoh penerimaan.
+
+111
+00:07:20,833 --> 00:07:23,958
+Mulai dengan mengunggah foto surat jalan atau berkas PDF.
+
+112
+00:07:24,042 --> 00:07:28,208
+AURELIA menggunakan OCR untuk membaca isi surat dan mengisi formulir.
+
+113
+00:07:28,500 --> 00:07:30,708
+Dokumen asli tetap terlihat di sebelah kiri.
+
+114
+00:07:30,792 --> 00:07:36,042
+Cocokkan nomor surat, tanggal, tujuan,
+dan rincian barang dengan hasil baca di sebelah kanan.
+
+115
+00:07:36,375 --> 00:07:40,458
+Formulir menyesuaikan jenis dokumen, termasuk surat pengeluaran dan transfer.
+
+116
+00:07:40,542 --> 00:07:42,667
+Koreksi hasil baca sebelum membuat draf.
+
+117
+00:07:42,958 --> 00:07:46,000
+Bila surat perlu dibuat, pilih templat di generator dokumen.
+
+118
+00:07:46,042 --> 00:07:51,083
+Isian formulir ditampilkan sebagai pratinjau
+surat yang bisa diperiksa sebelum diunduh.
+
+119
+00:07:51,375 --> 00:07:54,917
+Kembali ke penerimaan. Surat mencantumkan dua puluh empat unit.
+
+120
+00:07:55,000 --> 00:07:58,667
+Petugas memeriksa jenis barang, nomor lot, dan jumlah yang datang.
+
+121
+00:07:59,000 --> 00:08:02,708
+Dari dua puluh empat unit yang diperiksa, dua tidak lolos inspeksi.
+
+122
+00:08:02,792 --> 00:08:05,875
+Berarti hanya dua puluh dua yang diajukan untuk masuk stok.
+
+123
+00:08:06,167 --> 00:08:12,417
+Sesudah disetujui, petugas melengkapi berita acara dan
+memeriksa lampiran sebelum menyelesaikan penerimaan.
+
+124
+00:08:12,750 --> 00:08:17,583
+Stok otomatis bertambah dari seratus
+sembilan menjadi seratus tiga puluh satu unit.
+
+125
+00:08:17,625 --> 00:08:20,042
+Jumlahnya sesuai barang yang lolos inspeksi.
+
+126
+00:08:20,375 --> 00:08:23,042
+Sekarang kita buka contoh pengeluaran yang terpisah.
+
+127
+00:08:23,083 --> 00:08:27,542
+Petugas mencocokkan surat permintaan,
+penerima, dan jumlah yang akan dikeluarkan.
+
+128
+00:08:27,833 --> 00:08:30,083
+Setelah memilih lot, masukkan jumlah permintaan.
+
+129
+00:08:30,167 --> 00:08:34,833
+Untuk pengeluaran dua belas unit, sisa persediaan sudah terlihat sebelum diajukan.
+
+130
+00:08:35,125 --> 00:08:37,375
+Hasil inspeksi masuk ke tahap persetujuan.
+
+131
+00:08:37,458 --> 00:08:41,333
+Ada dua tingkat pemeriksaan sebelum pengeluaran bisa diselesaikan.
+
+132
+00:08:41,625 --> 00:08:47,917
+Setelah proses selesai, saldo pada contoh ini berkurang
+dari seratus sembilan menjadi sembilan puluh tujuh unit.
+
+133
+00:08:48,250 --> 00:08:52,458
+Pada transfer, pilih gudang asal dan tujuan, lalu barang yang dipindahkan.
+
+134
+00:08:52,542 --> 00:08:55,083
+Dalam contoh ini, kita memindahkan sepuluh unit.
+
+135
+00:08:55,417 --> 00:08:58,208
+Pratinjau memperlihatkan dampaknya di kedua gudang.
+
+136
+00:08:58,292 --> 00:09:03,000
+Saldo asal akan berkurang sepuluh, dan saldo
+tujuan bertambah dengan jumlah yang sama.
+
+137
+00:09:03,292 --> 00:09:05,583
+Setelah disetujui, kedua saldo diperbarui.
+
+138
+00:09:05,667 --> 00:09:08,250
+Total gabungan tetap seratus tujuh puluh enam unit.
+
+139
+00:09:12,542 --> 00:09:16,667
+Bagi pemeriksa, kotak persetujuan mengumpulkan pengajuan yang perlu ditinjau.
+
+140
+00:09:16,750 --> 00:09:20,875
+Buka satu transaksi untuk melihat asal, tujuan, dan riwayat tahapannya.
+
+141
+00:09:21,208 --> 00:09:25,000
+Pada saat serah terima, periksa kelengkapan berkas melalui tab dokumen.
+
+142
+00:09:25,083 --> 00:09:27,375
+Riwayat proses tetap tersedia di sampingnya.
+
+143
+00:09:27,708 --> 00:09:32,083
+Untuk pelaporan, jejak audit memuat tindakan, waktu, dan petugas yang tercatat.
+
+144
+00:09:32,125 --> 00:09:35,042
+Saring catatan yang diperlukan, lalu unduh hasilnya.
+
+145
+00:09:35,333 --> 00:09:38,208
+Setiap pengguna memulai dari tampilan sesuai perannya.
+
+146
+00:09:38,250 --> 00:09:43,583
+Tim pusat memantau seluruh satuan, sementara
+admin gudang menangani pekerjaan di lokasinya.
+
+147
+00:09:43,875 --> 00:09:50,583
+Dari satu peringatan suhu hingga perubahan stok, setiap
+keputusan berawal dari informasi yang bisa diperiksa bersama.
+
+148
+00:09:50,625 --> 00:09:52,375
+Inilah AURELIA 2.0.
